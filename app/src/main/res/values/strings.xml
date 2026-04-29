@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Lost and Found</string>
+    <string name="app_subtitle">Post lost or found items, filter by category, and remove adverts once they are returned.</string>
+    <string name="new_post">New advert</string>
+    <string name="post_type">Post type</string>
+    <string name="category">Category</string>
+    <string name="title_hint">Item title</string>
+    <string name="description_hint">Description</string>
+    <string name="location_hint">Last seen or found location</string>
+    <string name="contact_hint">Contact details</string>
+    <string name="selected_image">Selected item image</string>
+    <string name="listing_image">Listing image</string>
+    <string name="upload_image">Upload required image</string>
+    <string name="save_post">Save advert</string>
+    <string name="current_adverts">Current adverts</string>
+    <string name="filter_by_category">Filter by category</string>
+    <string name="no_items">No adverts match this category yet.</string>
+    <string name="remove_advert">Remove advert</string>
+    <string name="create_new_advert">Create a new advert</string>
+    <string name="show_all_items">Show all lost and found items</string>
+    <string name="create_advert_title">Create a new advert</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="description">Description</string>
+    <string name="date">Date</string>
+    <string name="location">Location</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="lost_found_items">Lost &amp; Found Items</string>
+    <string name="remove">Remove</string>
+</resources>
